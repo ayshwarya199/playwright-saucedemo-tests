@@ -6,5 +6,6 @@ export default defineConfig({
     headless: false, // open browser instead of headless
     viewport: { width: 1280, height: 720 },
     launchOptions: { slowMo: 2000 } ,
+    video: 'on' ,
   },
 });
